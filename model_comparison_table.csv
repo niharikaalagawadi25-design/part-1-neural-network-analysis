@@ -1,0 +1,4 @@
+Experiment,Hidden Layers,Activation,Batch Size,Epochs,Test Accuracy
+Experiment 1,16-8,ReLU,32,30,0.9825
+Experiment 2,32-16,ReLU,32,30,0.98
+Experiment 3,16-8,Tanh,64,30,0.9825
